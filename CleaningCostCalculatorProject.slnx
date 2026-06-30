@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/demo/">
+    <Project Path="demo/CleaningCostCalculator.Demo/CleaningCostCalculator.Demo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CleaningCostCalculator/CleaningCostCalculator.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CleaningCostCalculator.Tests/CleaningCostCalculator.Tests.csproj" />
+  </Folder>
+</Solution>
